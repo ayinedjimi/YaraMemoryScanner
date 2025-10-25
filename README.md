@@ -105,6 +105,10 @@ Contexte: [0x12345678 - 64, 0x12345678 + 64]
 - --
 
 
+# 🚀 Lister processus
+
+# 🚀 Exemple: notepad.exe PID 1234
+
 ## Architecture Technique
 
 ### Technologies
@@ -149,10 +153,6 @@ for (size_t i = 0; i <= buffer.size() - pattern.size(); ++i) {
 
 - --
 
-
-# 🚀 Lister processus
-
-# 🚀 Exemple: notepad.exe PID 1234
 
 ## Compilation
 
@@ -472,6 +472,14 @@ Pour bugs ou questions :
 
 **Note** : Outil destiné à professionnels forensics et malware analysts. Utilisation responsable requise.
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 - --
 
