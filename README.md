@@ -150,6 +150,10 @@ for (size_t i = 0; i <= buffer.size() - pattern.size(); ++i) {
 - --
 
 
+# 🚀 Lister processus
+
+# 🚀 Exemple: notepad.exe PID 1234
+
 ## Compilation
 
 ### Prérequis
@@ -176,10 +180,6 @@ cl.exe /W4 /EHsc /O2 /std:c++17 /D_UNICODE /DUNICODE ^
 
 - --
 
-
-# 🚀 Lister processus
-
-# 🚀 Exemple: notepad.exe PID 1234
 
 ## 🚀 Utilisation
 
@@ -472,6 +472,14 @@ Pour bugs ou questions :
 
 **Note** : Outil destiné à professionnels forensics et malware analysts. Utilisation responsable requise.
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 ---
 
