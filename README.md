@@ -18,6 +18,10 @@ Cette implémentation utilise un **moteur YARA simplifié** pour éviter les dé
 - --
 
 
+# 🚀 Lister processus
+
+# 🚀 Exemple: notepad.exe PID 1234
+
 ## ✨ Fonctionnalités Principales
 
 ### 1. Scan Mémoire Processus
@@ -104,10 +108,6 @@ Contexte: [0x12345678 - 64, 0x12345678 + 64]
 
 - --
 
-
-# 🚀 Lister processus
-
-# 🚀 Exemple: notepad.exe PID 1234
 
 ## Architecture Technique
 
@@ -472,6 +472,14 @@ Pour bugs ou questions :
 
 **Note** : Outil destiné à professionnels forensics et malware analysts. Utilisation responsable requise.
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 - --
 
